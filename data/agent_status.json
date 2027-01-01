@@ -21,26 +21,27 @@
     "last_success_utc": "2026-10-24T16:07:09Z"
   },
   "daily": {
-    "last_attempt_utc": "2026-10-24T16:10:24Z",
+    "last_attempt_utc": "2027-01-01T18:54:09Z",
     "last_attempt_ok": true,
     "summary": {
       "candidates": 0,
       "added": 0,
       "rejected": 0,
-      "state_reports": 1,
+      "state_reports": 0,
       "states_added": 0,
       "verifier_errors": 0
     },
     "usage": {
-      "calls": 2,
-      "input_tokens": 308844,
-      "cache_read_tokens": 0,
-      "output_tokens": 5502,
-      "web_searches": 32
+      "calls": 1,
+      "input_tokens": 48,
+      "cache_write_tokens": 53667,
+      "cache_read_tokens": 652129,
+      "output_tokens": 7006,
+      "web_searches": 25
     },
-    "estimated_cost_usd": 1.67,
+    "estimated_cost_usd": 0.92,
     "model": "claude-opus-5-5",
-    "last_success_utc": "2026-10-24T16:10:24Z"
+    "last_success_utc": "2027-01-01T18:54:09Z"
   },
   "validate": {
     "last_attempt_utc": "2026-10-24T16:53:00Z",
